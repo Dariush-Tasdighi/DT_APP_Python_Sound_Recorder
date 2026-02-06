@@ -1,0 +1,5 @@
+pip
+rich
+numpy
+soundfile
+sounddevice
